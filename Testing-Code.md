@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1niw8CzrnZJSeJ-0PQ4IYD9FH9hlO8qs63v0dE6AXYmI/edit#heading=h.bqict9um6er1
+* [Notes from AFSC R UG](https://docs.google.com/document/d/1niw8CzrnZJSeJ-0PQ4IYD9FH9hlO8qs63v0dE6AXYmI/edit#heading=h.bqict9um6er1)
